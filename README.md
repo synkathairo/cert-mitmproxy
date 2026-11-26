@@ -1,6 +1,6 @@
 # certmitmproxy
 
-addons for mitmproxy to block RSA-based certs[1], or RSA + ECDSA, as a test to see how much of the web depends on different public key signature or encryption algorithms
+addons for mitmproxy to block RSA-based certs[^1], or RSA + ECDSA, as a test to see how much of the web depends on different public key signature or encryption algorithms
 
 ## Usage
 
